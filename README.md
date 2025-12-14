@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # A Website Related To Health Care
 
 A Health Related Fitness Website Made With React Js. Apart From That i used firebase for authentication system.I will be adding some more features in future
@@ -51,3 +52,6 @@ This website has a clear Classes page with a Contact Us page. Most Gym Website u
 
 
 
+=======
+# Fitness-Pro-Responsive-Website-With-Firebase-Authentication
+>>>>>>> c2c9405ab6951d726a850e44928be8b02b09b81d
